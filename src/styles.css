@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Material M3 Indigo & Slate token calibration for Light and Dark modes */
+:root {
+  --mat-sys-primary: #4f46e5;
+  --mat-sys-on-primary: #ffffff;
+  --mat-sys-primary-container: #e0e7ff;
+  --mat-sys-on-primary-container: #312e81;
+  --mat-sys-surface: #ffffff;
+  --mat-sys-surface-container: #f8fafc;
+  --mat-sys-surface-container-low: #f8fafc;
+  --mat-sys-surface-container-high: #f1f5f9;
+  --mat-sys-on-surface: #0f172a;
+  --mat-sys-on-surface-variant: #475569;
+  --mat-sys-outline: #cbd5e1;
+  --mat-sys-outline-variant: #e2e8f0;
+  --mat-sys-background: #f8fafc;
+  --mat-sys-on-background: #0f172a;
+}
+
+html.dark {
+  color-scheme: dark;
+  --mat-sys-primary: #818cf8;
+  --mat-sys-on-primary: #0f172a;
+  --mat-sys-primary-container: #312e81;
+  --mat-sys-on-primary-container: #e0e7ff;
+  --mat-sys-surface: #0f172a;
+  --mat-sys-surface-container: #0f172a;
+  --mat-sys-surface-container-low: #020617;
+  --mat-sys-surface-container-high: #1e293b;
+  --mat-sys-on-surface: #f1f5f9;
+  --mat-sys-on-surface-variant: #94a3b8;
+  --mat-sys-outline: #334155;
+  --mat-sys-outline-variant: #1e293b;
+  --mat-sys-background: #020617;
+  --mat-sys-on-background: #f1f5f9;
+}
+
+/* Preserve Material outlined form-field notch border alongside Tailwind CSS v4 preflight */
+.mdc-notched-outline__notch {
+  border-right: none !important;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+}
+
+/* Compact Material field adjustments for dense SaaS toolbars */
+.if-compact-field .mat-mdc-form-field-subscript-wrapper {
+  display: none;
+}
+
+.mat-mdc-snack-bar-container {
+  --mdc-snackbar-container-color: #0f172a;
+  --mdc-snackbar-supporting-text-color: #f8fafc;
+}

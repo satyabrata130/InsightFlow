@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out-tsc/app",
+    "allowImportingTsExtensions": false,
+    "noEmit": false,
+    "types": []
+  },
+  "files": ["src/main.ts"],
+  "include": ["src/app/**/*.ts", "src/environments/**/*.ts"]
+}

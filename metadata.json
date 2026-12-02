@@ -1,0 +1,8 @@
+{
+  "name": "InsightFlow",
+  "description": "AI-Powered Data Analytics & Business Intelligence Platform for dataset profiling, data cleaning, interactive visualizations, machine learning, custom dashboards, and grounded AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
